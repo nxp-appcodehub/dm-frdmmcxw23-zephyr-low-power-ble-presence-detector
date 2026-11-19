@@ -1,0 +1,28 @@
+/*
+ * Copyright 2026 NXP
+ *
+ * SPDX-License-Identifier: BSD-3-Clause
+ */
+
+/ {
+	aliases {
+		i2c-0 = &flexcomm1;
+	};
+};
+
+&flexcomm1 {
+	status = "okay";
+	compatible = "nxp,lpc-i2c";
+	clock-frequency = <I2C_BITRATE_STANDARD>;
+	#address-cells = <1>;
+	#size-cells = <0>;
+	pinctrl-0 = <&pinmux_flexcomm1_i2c>;
+	pinctrl-names = "default";
+};
+
+&peripheral {
+	ble_ll: ble_controller {
+		max-tx-power-dbm = <0>;
+	};
+
+};

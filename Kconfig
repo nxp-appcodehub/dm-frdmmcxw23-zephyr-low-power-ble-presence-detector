@@ -1,0 +1,13 @@
+
+# Copyright 2026 NXP
+#  SPDX-License-Identifier: BSD-3-Clause
+
+source "Kconfig.zephyr"
+
+config TMF882X_LOG_LEVEL
+    int "TMF882X driver log level"
+    default 0
+    range 0 4
+    help
+      Log level for the tmf882x module.
+      0=OFF, 1=ERR, 2=WRN, 3=INF, 4=DBG
